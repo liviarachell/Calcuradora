@@ -1,0 +1,86 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffe4ec;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Card */
+.card {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Título */
+.card h2 {
+    text-align: center;
+    color: #e91e63;
+    margin-bottom: 15px;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 7px;
+    margin-top: 5px;
+    border: 1px solid #f8bbd0;
+    border-radius: 5px;
+}
+
+/* Botão */
+button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 8px;
+    border: none;
+    border-radius: 6px;
+    background-color: #ec407a;
+    color: white;
+    cursor: pointer;
+}
+
+/* Resultado */
+#resultado {
+    margin-top: 15px;
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 8px;
+    width: 300px;
+    text-align: center;
+}
+
+/* Oculto */
+.hidden {
+    display: none;
+}
+
+/* Texto */
+#resultado p {
+    margin: 5px 0;
+}
+
+/* Lucro */
+#out-lucro {
+    font-weight: bold;
+}
